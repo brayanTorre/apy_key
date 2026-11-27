@@ -1,6 +1,11 @@
 import os, json, joblib
 import pandas as pd
 import streamlit as st
+import sklearn, joblib, numpy, pandas
+print("scikit-learn==" + sklearn.__version__)
+print("joblib==" + joblib.__version__)
+print("numpy==" + numpy.__version__)
+print("pandas==" + pandas.__version__)
 from openai import OpenAI
 
 st.set_page_config(page_title='Riesgo actuarial', layout='centered')
