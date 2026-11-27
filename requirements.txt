@@ -1,6 +1,6 @@
 streamlit
-pandas==<la que te salió>
-numpy==<la que te salió>
-scikit-learn==<la que te salió>
-joblib==<la que te salió>
+pandas==2.2.2
+numpy==2.0.2
+scikit-learn==1.6.1
+joblib==1.5.1
 openai
