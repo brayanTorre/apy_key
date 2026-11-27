@@ -59,6 +59,17 @@ with st.form('datos'):
     enviar = st.form_submit_button('Evaluar')
 
 if enviar:
+    cliente = pd.DataFrame([{
+        'age': age,
+        'sex': sex,
+        'bmi': bmi,
+        'children': children,
+        'smoker': smoker,
+        'region': region,
+        'charges': charges
+    }])
+
+    cliente = cliente[metadata['features_kmeans']]
 
     cliente = cliente[metadata['features_kmeans']]
 
