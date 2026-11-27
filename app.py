@@ -33,7 +33,7 @@ st.write(metadata)
 st.stop()
 df = cargar_base()
 
-mapa = {int(k): v for k, v in metadata['mapa_riesgo'].items()}
+mapa = {0: 'Bajo', 1: 'Medio', 2: 'Alto'}
 
 st.caption(metadata['nombre_modelo'])
 
