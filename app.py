@@ -29,11 +29,10 @@ def cargar_base():
     return pd.read_csv(csv)
 
 modelo, metadata = cargar_modelo()
-st.write(metadata)
-st.stop()
+
 df = cargar_base()
 
-mapa = {0: 'Bajo', 1: 'Medio', 2: 'Alto'}
+mapa = {int(k): v for k, v in metadata['nombre_real'].items()}
 
 st.caption(metadata['nombre_modelo'])
 
