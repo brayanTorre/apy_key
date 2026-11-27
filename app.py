@@ -29,6 +29,8 @@ def cargar_base():
     return pd.read_csv(csv)
 
 modelo, metadata = cargar_modelo()
+st.write(metadata)
+st.stop()
 df = cargar_base()
 
 mapa = {int(k): v for k, v in metadata['mapa_riesgo'].items()}
