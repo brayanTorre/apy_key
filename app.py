@@ -32,9 +32,9 @@ modelo, metadata = cargar_modelo()
 
 df = cargar_base()
 
-mapa = {int(k): v for k, v in metadata['nombre_real'].items()}
+mapa = {int(k): v for k, v in metadata['kmeans']['mapa_riesgo'].items()}
 
-st.caption(metadata['nombre_modelo'])
+st.caption(metadata['proyecto'])
 
 with st.form('datos'):
 
@@ -60,15 +60,7 @@ with st.form('datos'):
 
 if enviar:
 
-    cliente = pd.DataFrame([{
-        'age': age,
-        'sex': sex,
-        'bmi': bmi,
-        'children': children,
-        'smoker': smoker,
-        'region': region,
-        'charges': charges
-    }])
+    cliente = cliente[metadata['features_kmeans']]
 
     cluster = int(modelo.predict(cliente)[0])
 
